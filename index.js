@@ -15,7 +15,7 @@ inquirer
   ])
   .then((answers) => {
     
-        const url = answers.url;
+        const url = answers.URL;
         var qr_svg = qr.image(url);
         qr_svg.pipe(fs.createWriteStream('qr-image.png'));
         
